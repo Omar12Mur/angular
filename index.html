@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptos de Angular</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #dd0031;
+            text-align: center;
+            border-bottom: 2px solid #dd0031;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #333;
+            margin-top: 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        code {
+            background-color: #f1f1f1;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Conceptos Clave de Angular</h1>
+
+    <h2>🔒 Vistas Protegidas</h2>
+    <p>Son páginas web que requieren que el usuario esté autenticado antes de poder verlas.</p>
+    <ul>
+        <li><strong>Acceso restringido:</strong> Bloquean por completo a los usuarios no autorizados.</li>
+        <li><strong>Seguridad:</strong> Resguardan información sensible, privada o de configuración.</li>
+        <li><strong>Ejemplo común:</strong> El panel de control de una cuenta bancaria o un perfil de usuario.</li>
+    </ul>
+
+    <h2>🛡️ Guards en Angular</h2>
+    <p>Son scripts con lógica especial que autorizan o deniegan el acceso a diferentes rutas.</p>
+    <ul>
+        <li><strong>CanActivate:</strong> Controla si un usuario puede entrar a una ruta específica.</li>
+        <li><strong>CanDeactivate:</strong> Controla si un usuario puede salir de la ruta actual (útil para avisar si hay cambios sin guardar).</li>
+        <li><strong>CanMatch:</strong> Verifica si una ruta coincide y puede cargarse en la aplicación.</li>
+    </ul>
+
+    <h2>🔄 Interpolar (Interpolación)</h2>
+    <p>Es el mecanismo para incrustar datos dinámicos del código TypeScript directamente en la plantilla HTML.</p>
+    <ul>
+        <li><strong>Sintaxis:</strong> Se utiliza mediante la doble llave <code>{{ }}</code>.</li>
+        <li><strong>Dinámico:</strong> Refleja los cambios en la pantalla de forma automática al cambiar la variable.</li>
+        <li><strong>Ejemplo:</strong> Mostrar el texto informativo de bienvenida usando <code>{{ usuario.nombre }}</code>.</li>
+    </ul>
+
+    <h2>🛠️ ngIf y ngFor</h2>
+    <p>Son directivas estructurales que alteran la forma y cantidad de elementos en el DOM HTML.</p>
+    <ul>
+        <li><strong>ngIf:</strong> Inserta o elimina un elemento visual dependiendo de si una condición es verdadera o falsa.</li>
+        <li><strong>ngFor:</strong> Repite un fragmento de código HTML por cada elemento que exista dentro de una lista o arreglo.</li>
+        <li><strong>Uso práctico:</strong> Crear listas dinámicas, barras de navegación adaptativas o tablas de datos.</li>
+    </ul>
+</div>
+
+</body>
+</html>
